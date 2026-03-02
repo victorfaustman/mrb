@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Склад ткани — главная</title>
+</head>
+<body>
+<a class="skip" href="#content">К содержимому</a>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="На главную">
+        <img src="assets/logo.png" alt="Логотип" />
+        <div class="title">
+          <strong>Склад ткани</strong>
+          <span>Импорт из Турции • склад в наличии</span>
+        </div>
+      </a>
+
+      <nav class="links" aria-label="Навигация">
+        <a class="link" data-page="index.html" href="index.html">Главная</a>
+        <a class="link" data-page="v-nalichii.html" href="v-nalichii.html">В наличии</a>
+        <a class="link" data-page="dizainy.html" href="dizainy.html">Дизайны</a>
+      </nav>
+
+      <div class="actions">
+        <a class="btn primary small" href="#contacts">Контакты</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <div class="container">
+    <section class="hero">
+      <div class="card">
+        <span class="badge">Склад в наличии • импорт из Турции</span>
+        <h1 class="h1">Ткани из Турции: склад, поставки, подбор дизайнов</h1>
+        <p class="lead">
+          Кратко: мы привозим ткани из Турции и держим складские позиции в наличии.
+          Помогаем подобрать дизайн под ваш ассортимент, отправляем образцы, быстро отгружаем по регионам.
+        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="v-nalichii.html">Смотреть «В наличии»</a>
+          <a class="btn" href="dizainy.html">Смотреть «Дизайны»</a>
+        </div>
+        <div class="kpi">
+          <span class="pill"><strong>Склад:</strong> в наличии</span>
+          <span class="pill"><strong>Поставка:</strong> под заказ</span>
+          <span class="pill"><strong>Формат:</strong> опт</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">Чем можем помочь</div>
+        <ul class="list">
+          <li>Подбор тканей и дизайнов под запрос</li>
+          <li>Поставка со склада или под заказ</li>
+          <li>Образцы (по договорённости)</li>
+          <li>Отгрузка и доставка</li>
+        </ul>
+        <div style="margin-top:14px">
+          <div class="section-title">Мини‑бриф</div>
+          <div class="small muted">Напишите: тип ткани, цвет/принт, метраж, город доставки.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Блоки">
+      <div class="card col-8">
+        <div class="section-title">О компании</div>
+        <p class="small">
+          Здесь можно поставить 3–5 предложений о компании: опыт, каналы поставок, позиционирование,
+          с какими клиентами работаете (ателье, магазины, производители), условия по минимальным партиям.
+        </p>
+        <p class="small muted">
+          Текст легко заменить: откройте <strong>index.html</strong> и отредактируйте блок «О компании».
+        </p>
+      </div>
+      <div class="card col-4">
+        <div class="section-title">Кнопки</div>
+        <p class="small muted">Акцентный цвет — жёлтый (кнопки/бейджи). Фон — молочный.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+          <a class="btn primary small" href="v-nalichii.html">В наличии</a>
+          <a class="btn small" href="dizainy.html">Дизайны</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer id="contacts">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="section-title">Контакты</div>
+        <div class="small">
+          <div><strong>Телефон:</strong> <a href="tel:+0000000000">+0 (000) 000‑00‑00</a></div>
+          <div><strong>WhatsApp/Telegram:</strong> <a href="https://wa.me/00000000000" rel="noopener">написать</a></div>
+          <div><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a></div>
+          <div><strong>Адрес склада:</strong> Укажите адрес склада</div>
+        </div>
+        <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+          <button class="btn small" data-copy="+0000000000" type="button">Скопировать телефон</button>
+          <button class="btn small" data-copy="info@example.com" type="button">Скопировать email</button>
+        </div>
+        <hr class="sep" />
+        <div class="small">© <span id="y"></span> Склад ткани. Все права защищены.</div>
+      </div>
+      <div>
+        <div class="section-title">Быстрый запрос</div>
+        <div class="small muted">Напишите, какие ткани интересуют — отвечаем в рабочее время.</div>
+        <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="https://t.me/" rel="noopener">Написать в Telegram</a>
+          <a class="btn" href="https://wa.me/" rel="noopener">Написать в WhatsApp</a>
+        </div>
+        <div class="kpi" style="margin-top:14px">
+          <span class="pill">Импорт из Турции</span>
+          <span class="pill">Работаем с оптом</span>
+          <span class="pill">Быстрая отгрузка</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+<script src="app.js" defer></script>
+</body>
+</html>

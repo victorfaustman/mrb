@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Склад ткани — в наличии</title>
+</head>
+<body>
+<a class="skip" href="#content">К содержимому</a>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="На главную">
+        <img src="assets/logo.png" alt="Логотип" />
+        <div class="title">
+          <strong>Склад ткани</strong>
+          <span>Импорт из Турции • склад в наличии</span>
+        </div>
+      </a>
+
+      <nav class="links" aria-label="Навигация">
+        <a class="link" data-page="index.html" href="index.html">Главная</a>
+        <a class="link" data-page="v-nalichii.html" href="v-nalichii.html">В наличии</a>
+        <a class="link" data-page="dizainy.html" href="dizainy.html">Дизайны</a>
+      </nav>
+
+      <div class="actions">
+        <a class="btn primary small" href="#contacts">Контакты</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <div class="container">
+    <div class="card">
+      <span class="badge">Каталог склада</span>
+      <h1 class="h1" style="margin-top:10px">В наличии</h1>
+      <p class="lead">Пример таблицы. Замените позиции под ваш склад: название, состав, ширина, плотность, цена и наличие.</p>
+
+      <div class="filters" aria-label="Фильтры">
+        <input id="invSearch" class="input" placeholder="Поиск по названию / составу…" />
+        <select id="invType" class="select" aria-label="Тип">
+          <option value="all">Все типы</option>
+          <option value="cotton">Хлопок</option>
+          <option value="knit">Трикотаж</option>
+          <option value="suit">Костюмная</option>
+        </select>
+        <select id="invStock" class="select" aria-label="Наличие">
+          <option value="all">Всё</option>
+          <option value="yes">Есть</option>
+          <option value="low">Мало</option>
+        </select>
+      </div>
+
+      <table class="table" data-inventory>
+        <thead>
+          <tr>
+            <th>Позиция</th>
+            <th>Состав</th>
+            <th>Ширина</th>
+            <th>Плотность</th>
+            <th>Статус</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-type="cotton" data-stock="yes">
+            <td>Хлопок поплин (база)</td>
+            <td>100% хлопок</td>
+            <td>150 см</td>
+            <td>110 г/м²</td>
+            <td><span class="tag">Есть</span></td>
+          </tr>
+          <tr data-type="knit" data-stock="low">
+            <td>Футер 2‑нитка</td>
+            <td>95% хлопок / 5% эластан</td>
+            <td>180 см</td>
+            <td>240 г/м²</td>
+            <td><span class="tag">Мало</span></td>
+          </tr>
+          <tr data-type="suit" data-stock="yes">
+            <td>Костюмная (смесовая)</td>
+            <td>65% полиэстер / 35% вискоза</td>
+            <td>150 см</td>
+            <td>200 г/м²</td>
+            <td><span class="tag">Есть</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="small muted" style="margin-top:12px">
+        Совет: если вам удобнее, можно заменить таблицу на карточки или выгружать каталог из Google Sheets.
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer id="contacts">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="section-title">Контакты</div>
+        <div class="small">
+          <div><strong>Телефон:</strong> <a href="tel:+0000000000">+0 (000) 000‑00‑00</a></div>
+          <div><strong>WhatsApp/Telegram:</strong> <a href="https://wa.me/00000000000" rel="noopener">написать</a></div>
+          <div><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a></div>
+          <div><strong>Адрес склада:</strong> Укажите адрес склада</div>
+        </div>
+        <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+          <button class="btn small" data-copy="+0000000000" type="button">Скопировать телефон</button>
+          <button class="btn small" data-copy="info@example.com" type="button">Скопировать email</button>
+        </div>
+        <hr class="sep" />
+        <div class="small">© <span id="y"></span> Склад ткани. Все права защищены.</div>
+      </div>
+      <div>
+        <div class="section-title">Быстрый запрос</div>
+        <div class="small muted">Напишите, какие ткани интересуют — отвечаем в рабочее время.</div>
+        <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="https://t.me/" rel="noopener">Написать в Telegram</a>
+          <a class="btn" href="https://wa.me/" rel="noopener">Написать в WhatsApp</a>
+        </div>
+        <div class="kpi" style="margin-top:14px">
+          <span class="pill">Импорт из Турции</span>
+          <span class="pill">Работаем с оптом</span>
+          <span class="pill">Быстрая отгрузка</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+<script src="app.js" defer></script>
+</body>
+</html>
